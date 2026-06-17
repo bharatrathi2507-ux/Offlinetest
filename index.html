@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style_style.css">
+</head>
+<body>
+    <div class="calculator">
+        <!-- Display Screen -->
+        <div class="display">
+            <span class="previous-operand"></span>
+            <span class="current-operand">0</span>
+        </div>
+
+        <!-- Buttons Grid -->
+        <div class="buttons">
+            <!-- Row 1 -->
+            <button class="btn operator" data-value="+">+</button>
+            <button class="btn number" data-value="7">7</button>
+            <button class="btn number" data-value="8">8</button>
+            <button class="btn operator" data-value="-">-</button>
+
+            <!-- Row 2 -->
+            <button class="btn number" data-value="4">4</button>
+            <button class="btn number" data-value="5">5</button>
+            <button class="btn operator" data-value="*">x</button>
+            <button class="btn operator" data-value="+/-">+</button> <!-- Example operation -->
+
+            <!-- Row 3 -->
+            <button class="btn number" data-value="6">6</button>
+            <button class="btn number" data-value="7">7</button>
+            <button class="btn operator" data-value="/">/</button>
+            <button class="btn equals" data-value="=">=</button>
+
+            <!-- Row 4 -->
+            <button class="btn number" data-value="1">1</button>
+            <button class="btn number" data-value="2">2</button>
+            <button class="btn number" data-value="3">3</button>
+            <button class="btn" data-value="0" class="zero">0</button>
+
+            <!-- Bottom Row -->
+            <button class="btn number" data-value=".">.</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
